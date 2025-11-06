@@ -20,7 +20,7 @@ fn main() {
     }
 
     let mut input = String::new();
-    if file.is_empty()  {
+    if file.is_empty() {
         io::stdin().read_to_string(&mut input)
             .expect("Failed to read");
     } else {
